@@ -44,6 +44,13 @@ password reset remain unavailable pending licensed review.
   traffic to the standalone backend. Set `PORT` or `API_SERVER_URL` to override
   the defaults.
 
+## Vercel deployment
+
+`vercel.json` rewrites `/api/*` requests to the deployed backend, keeping API
+requests same-origin for session cookies. No `VITE_API_BASE_URL` setting is
+needed. Confirm `https://medicostbd-backend.vercel.app/api/health` is healthy
+before testing frontend API features.
+
 ## লাইভে যাওয়ার আগে — যেসব তথ্য/লিংক যোগ করবেন
 
 কোড ইতিমধ্যেই "সম্পূর্ণ", শুধু নিচের TODO(launch) চিহ্নিত জায়গাগুলো
