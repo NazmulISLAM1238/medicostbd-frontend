@@ -1,0 +1,13 @@
+{
+  "name": "MediCostBD — হাসপাতাল, ডাক্তার ও ফার্মেসি",
+  "short_name": "MediCostBD",
+  "description": "বাংলাদেশের হাসপাতাল, ডাক্তার সিরিয়াল, স্বাস্থ্য পরীক্ষার আনুমানিক খরচ, এআই লক্ষণ বিশ্লেষণ এবং অনলাইন ফার্মেসি প্ল্যাটফর্ম।",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d9488",
+  "lang": "bn",
+  "icons": [
+    { "src": "/logo-mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
